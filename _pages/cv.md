@@ -14,7 +14,16 @@ Download the public version of my CV
 
 Professional Appointments
 ======
-* 2025.04 to Present: Staff Research Scientist / Principal Investigator
+* 2026.08 to Present: Derecho Assistant Professor
+  * School of Computing
+  * Department of Energy and Petroleum Engineering
+  * University of Wyoming
+    
+* 2026.08 to Present: Adjunct Faculty
+  * School of Energy Resources
+  * University of Wyoming
+    
+* 2025.04 to 2026.08: Research Scientist
   * Hydrogen Energy Research Center, School of Energy Resources
   * University of Wyoming
 
