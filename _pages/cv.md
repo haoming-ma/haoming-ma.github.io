@@ -14,25 +14,25 @@ Download the public version of my CV
 
 Professional Appointments
 ======
-* 2026.08 to Present: Derecho Assistant Professor
+* 2026.08 to Present: _Derecho Assistant Professor_
   * School of Computing
   * Department of Energy and Petroleum Engineering
   * University of Wyoming
     
-* 2026.08 to Present: Adjunct Faculty
+* 2026.08 to Present: _Adjunct Faculty_
   * School of Energy Resources
   * University of Wyoming
     
-* 2025.04 to 2026.08: Research Scientist
+* 2025.04 to 2026.08: _Research Scientist_
   * Hydrogen Energy Research Center, School of Energy Resources
   * University of Wyoming
 
-* 2023.11 to 2025.04: Post-doctoral Fellow
+* 2023.11 to 2025.04: _Post-doctoral Fellow_
   * Center for Energy and Environmental Systems Analysis
   * Hildebrand Department of Petroleum and Geosystems Engineering
   * University of Texas at Austin
 
-* 2022.09 to 2023.05: Sessional Instructor
+* 2022.09 to 2023.05: _Sessional Instructor_
   * Schulich School of Engineering 
   * University of Calgary
 <br>
