@@ -14,6 +14,19 @@ Retrieve full publication list on [Google Scholar](https://scholar.google.ca/cit
 ## Journal Articles
 
 <details class="pub-year" open>
+<summary><strong>2027</strong></summary>
+
+<p>
+<a href="{{ '/files/J25.pdf' | relative_url }}" target="_blank" rel="noopener">[J25]</a>
+Zhan, J.*, Cheng, J., Li, Y., Tan, P., Lin, X., <strong>Ma, H.</strong>, Wang, R.*, Zhang, Z.*, Ma, X.*, Chen, Z.*, (2027). Discrete fracture network-based numerical investigation of heterogeneous CO₂-enhanced geothermal systems considering wellbore heat loss. 184: 113394, <span style="color: blue;"><em>International Communications in Heat and Mass Transfer</em></span>.
+</p>
+
+</details>
+
+<details class="pub-year">
+<summary><strong>2026</strong></summary>
+
+<details class="pub-year">
 <summary><strong>2026</strong></summary>
 <p>
 <a href="{{ '/files/J24.pdf' | relative_url }}" target="_blank" rel="noopener">[J24]</a>
