@@ -14,41 +14,42 @@ Retrieve full publication list on [Google Scholar](https://scholar.google.ca/cit
 ## Journal Articles
 
 <details class="pub-year" open>
-<summary><strong>2027</strong></summary>
+  <summary><strong>2027</strong></summary>
 
-<p>
-<a href="{{ '/files/J25.pdf' | relative_url }}" target="_blank" rel="noopener">[J25]</a>
-Zhan, J.*, Cheng, J., Li, Y., Tan, P., Lin, X., <strong>Ma, H.</strong>, Wang, R.*, Zhang, Z.*, Ma, X.*, Chen, Z.*, (2027). Discrete fracture network-based numerical investigation of heterogeneous CO₂-enhanced geothermal systems considering wellbore heat loss. 184: 113394, <span style="color: blue;"><em>International Communications in Heat and Mass Transfer</em></span>.
-</p>
+  <p>
+    <a href="{{ '/files/J25.pdf' | relative_url }}" target="_blank" rel="noopener">[J25]</a>
+    Zhan, J.*, Cheng, J., Li, Y., Tan, P., Lin, X., <strong>Ma, H.</strong>, Wang, R.*, Zhang, Z.*, Ma, X.*, Chen, Z.*, (2027). Discrete fracture network-based numerical investigation of heterogeneous CO₂-enhanced geothermal systems considering wellbore heat loss. <span style="color: blue;"><em>International Communications in Heat and Mass Transfer</em></span>, 184: 113394.
+  </p>
 
 </details>
 
 <details class="pub-year">
-<summary><strong>2026</strong></summary>
-<p>
-<a href="{{ '/files/J24.pdf' | relative_url }}" target="_blank" rel="noopener">[J24]</a>
-Deng, P., Chen, Z.*, Peng, X., Di, C., <strong>Ma, H.</strong>, Wang, C., Xue, Z., Peng, L., (2026). Enabling Large-Scale Underground Hydrogen Storage in Aquifer-Driven Reservoirs: Integrated Technology and Economic Feasibility. 424: 128476, <span style="color: blue;"><em>Applied Energy</em></span>.
-</p>
-  
-<p>
-<a href="{{ '/files/J23.pdf' | relative_url }}" target="_blank" rel="noopener">[J23]</a>
-Gupta, S., Tullos, E., Lyon, D., <strong>Ma, H.</strong>, Ravikumar, A. P.*, (2026). Evaluating Field Performance Thresholds for Aerial Methane Technologies Using Large-Scale Field Measurements. 3:1497-1507, <span style="color: blue;"><em>ACS ES&amp;T Air</em></span>.
-</p>
+  <summary><strong>2026</strong></summary>
 
-<p>
-<a href="{{ '/files/J22.pdf' | relative_url }}" target="_blank" rel="noopener">[J22]</a>
-Xue, Z., Bi, J., <strong>Ma, H.</strong>, Sun, Z., Chen, Z.*, (2026). A robust physics-constrained neural operator framework for efficient geothermal resource development. 17:6929, <span style="color: blue;"><em>Nature Communications</em></span>.
-</p>
+  <p>
+    <a href="{{ '/files/J24.pdf' | relative_url }}" target="_blank" rel="noopener">[J24]</a>
+    Deng, P., Chen, Z.*, Peng, X., Di, C., <strong>Ma, H.</strong>, Wang, C., Xue, Z., Peng, L., (2026). Enabling Large-Scale Underground Hydrogen Storage in Aquifer-Driven Reservoirs: Integrated Technology and Economic Feasibility. <span style="color: blue;"><em>Applied Energy</em></span>, 424: 128476.
+  </p>
 
-<p>
-<a href="{{ '/files/J21.pdf' | relative_url }}" target="_blank" rel="noopener">[J21]</a>
-Yang, J., Yang, J., Chang, K., Lyu C., <strong>Ma, H.</strong>, Cheng, Q.*, Luo, Z.*, (2026). Techno-economic optimization of a modular PEM electrolysis system for distributed hydrogen production. <span style="color: blue;"><em>Applied Energy</em></span>. 413: 127759.
-</p>
+  <p>
+    <a href="{{ '/files/J23.pdf' | relative_url }}" target="_blank" rel="noopener">[J23]</a>
+    Gupta, S., Tullos, E., Lyon, D., <strong>Ma, H.</strong>, Ravikumar, A. P.*, (2026). Evaluating Field Performance Thresholds for Aerial Methane Technologies Using Large-Scale Field Measurements. <span style="color: blue;"><em>ACS ES&amp;T Air</em></span>, 3: 1497–1507.
+  </p>
 
-<p>
-<a href="{{ '/files/J20.pdf' | relative_url }}" target="_blank" rel="noopener">[J20]</a>
-Di, C., Tian, F., Zhao, L., Deng, P., <strong>Ma, H.</strong>, Liu, B., Peng, L., Chen, Z.*, (2026). Cooling Effects on Capillary Sealing in CO₂-Plume Geothermal Systems: Capillary Pressure Modeling and Leakage Assessment, <span style="color: blue;"><em>Environmental Science &amp; Technology</em></span>, 60(8), 6149-6161.
-</p>
+  <p>
+    <a href="{{ '/files/J22.pdf' | relative_url }}" target="_blank" rel="noopener">[J22]</a>
+    Xue, Z., Bi, J., <strong>Ma, H.</strong>, Sun, Z., Chen, Z.*, (2026). A robust physics-constrained neural operator framework for efficient geothermal resource development. <span style="color: blue;"><em>Nature Communications</em></span>, 17: 6929.
+  </p>
+
+  <p>
+    <a href="{{ '/files/J21.pdf' | relative_url }}" target="_blank" rel="noopener">[J21]</a>
+    Yang, J., Yang, J., Chang, K., Lyu, C., <strong>Ma, H.</strong>, Cheng, Q.*, Luo, Z.*, (2026). Techno-economic optimization of a modular PEM electrolysis system for distributed hydrogen production. <span style="color: blue;"><em>Applied Energy</em></span>, 413: 127759.
+  </p>
+
+  <p>
+    <a href="{{ '/files/J20.pdf' | relative_url }}" target="_blank" rel="noopener">[J20]</a>
+    Di, C., Tian, F., Zhao, L., Deng, P., <strong>Ma, H.</strong>, Liu, B., Peng, L., Chen, Z.*, (2026). Cooling Effects on Capillary Sealing in CO₂-Plume Geothermal Systems: Capillary Pressure Modeling and Leakage Assessment. <span style="color: blue;"><em>Environmental Science &amp; Technology</em></span>, 60(8): 6149–6161.
+  </p>
 
 </details>
 
