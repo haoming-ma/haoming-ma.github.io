@@ -17,6 +17,11 @@ Retrieve full publication list on [Google Scholar](https://scholar.google.ca/cit
   <summary><strong>2027</strong></summary>
 
   <p>
+    <a href="{{ '/files/J26.pdf' | relative_url }}" target="_blank" rel="noopener">[J26]</a>
+    Di, C., Tian, F.*, Zhao, L.*, Wei, Y., Deng, P., <strong>Ma, H.</strong>, Liu, B., Peng, L., Chen, Z.*, (2027). Toward secure CO₂-Plume geothermal extraction from deep hot aquifers: Assessment of thermal expansion-induced capillary sealing failure. <span style="color: blue;"><em>Gas Science and Engineering</em></span>, 158: 206079.
+  </p>
+
+  <p>
     <a href="{{ '/files/J25.pdf' | relative_url }}" target="_blank" rel="noopener">[J25]</a>
     Zhan, J.*, Cheng, J., Li, Y., Tan, P., Lin, X., <strong>Ma, H.</strong>, Wang, R.*, Zhang, Z.*, Ma, X.*, Chen, Z.*, (2027). Discrete fracture network-based numerical investigation of heterogeneous CO₂-enhanced geothermal systems considering wellbore heat loss. <span style="color: blue;"><em>International Communications in Heat and Mass Transfer</em></span>, 184: 113394.
   </p>
