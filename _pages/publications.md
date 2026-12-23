@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-Dr. Ma publishes research articles in energy and environmental engineering, with a primary focus on AI-driven modeling and analysis of large-scale geo-energy systems to inform real-time decision-making.
+Dr. Ma publishes research articles in the subject of energy and environmental engineering, with a primary focus on AI-driven modeling and analysis of large-scale geo-energy systems to inform real-time decision-making.
 
 Retrieve full publication list on [Google Scholar](https://scholar.google.ca/citations?user=AcM1KMkAAAAJ&hl=en).
 
