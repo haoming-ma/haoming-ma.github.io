@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-As of **May 2026**, Dr. Ma has authored or co-authored **23** peer-reviewed journal articles, such as in Nature Comminications, Environmental Science & Technology, Renewable and Sustainable Energy Reviews, Applied Ennergy, Energy Conversion and Management, and Energy. His work has been cited **~650** times, with an h-index of **12**.
+Dr. Ma publishes research articles in energy and environmental engineering, with a primary focus on AI-driven modeling and analysis of large-scale geo-energy systems to inform real-time decision-making.
 
 Retrieve full publication list on [Google Scholar](https://scholar.google.ca/citations?user=AcM1KMkAAAAJ&hl=en).
 
@@ -185,6 +185,16 @@ Xue, Z., Yao, S., <strong>Ma, H.</strong>, Zhang, C., Zhang, K., Chen, Z.*, (202
 <details>
   <summary><h2 style="display:inline;">Conference Proceedings</h2></summary>
 <br>
+  <p>[C21] <strong>Ma, H.</strong>, Buckhold, S., Nye, C., Holubnyak, E. (2026) Integrated system assessment of electro-sustainable aviation fuel pathways via Fischer–Tropsch synthesis. 18th International Conference on Greenhouse Gas Control Technologies (GHGT-18), Perth, Australia, Oct 25-29.</p>
+
+  <p>[C19] <strong>Ma, H.</strong> (2026) Comparative system analysis of geological hydrogen produced from natural accumulation versus engineered stimulation. InterPore Annual Meeting 2026, Nantes, France, May 19-22.</p>
+
+  <p>[C18] Ravikumar, A. P., <strong>Ma, H.</strong>, Zhu, Y., Long, W., Masnadi, M., Heath, G., Balcombe, P. (2025) Satellite data reveal global super-emitting liquefied natural gas supply chains. American Geophysical Union Annual Meeting (AGU25), New Orleans, LA, USA, Dec 15-19.</p>
+
+  <p>[C17] <strong>Ma, H.</strong>, Holubnyak, E. (2025) Modeling cost and emissions of natural hydrogen production. American Geophysical Union Annual Meeting (AGU25), New Orleans, LA, USA, Dec 15-19.</p>
+
+  <p>[C16] <strong>Ma, H.</strong> (2025) Super-emitting liquefied natural gas supply chains. EEMDL Annual Event 2025, Austin, TX, USA, Oct 21-23.</p>
+
   <p>[C15] <strong>Ma, H.</strong>, Zhu, Y., Long, W., Masnadi, M., Heath, G., Balcombe, P., Ravikumar, A. P. (2025) Measurement-informed, geospatial life-cycle GHG emissions of global liquefied-natural-gas supply chains. ACS Spring 2025, San Diego, CA, USA, Mar 23-27.</p>
 
   <p>[C14] Xue, Z., <strong>Ma, H.</strong>, Chen, Z. (2024) Combining geothermal-energy recovery and carbon sequestration in EGS using different working fluids. AGU 24, Washington, D.C., USA, Dec 9-13.</p>
