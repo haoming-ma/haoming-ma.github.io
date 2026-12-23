@@ -185,6 +185,8 @@ Xue, Z., Yao, S., <strong>Ma, H.</strong>, Zhang, C., Zhang, K., Chen, Z.*, (202
 <details>
   <summary><h2 style="display:inline;">Conference Proceedings</h2></summary>
 <br>
+  <p>[C22] <strong>Ma, H.</strong> (2026) Reservoir-Informed System Analyses for Subsurface Engineering, American Geophysical Union Annual Meeting (AGU26), San Francisco, CA USA, December 7-11.</p>
+  
   <p>[C21] <strong>Ma, H.</strong>, Buckhold, S., Nye, C., Holubnyak, E. (2026) Integrated system assessment of electro-sustainable aviation fuel pathways via Fischer–Tropsch synthesis. 18th International Conference on Greenhouse Gas Control Technologies (GHGT-18), Perth, Australia, Oct 25-29.</p>
 
   <p>[C19] <strong>Ma, H.</strong> (2026) Comparative system analysis of geological hydrogen produced from natural accumulation versus engineered stimulation. InterPore Annual Meeting 2026, Nantes, France, May 19-22.</p>
